@@ -54,6 +54,7 @@ A minimal neural network engine built from scratch in Python to explore how math
 
 - GitHub: [@RoshanKrishna14](https://github.com/RoshanKrishna14)
 - LinkedIn: [Connect with me](linkedin.com/in/roshan-krishna-4646162b1)
+- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/roshan-krishna-4646162b1/)
 
 ---
 
