@@ -53,7 +53,7 @@ A minimal neural network engine built from scratch in Python to explore how math
 ## Connect With Me
 
 - GitHub: [@RoshanKrishna14](https://github.com/RoshanKrishna14)
-- LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
+- LinkedIn: [Connect with me](linkedin.com/in/roshan-krishna-4646162b1)
 
 ---
 
